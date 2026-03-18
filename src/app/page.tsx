@@ -165,6 +165,28 @@ export default function Home() {
         </div>
       </section>
 
+      {/* CTA Banner */}
+      <section className="border-t border-border px-4 py-16">
+        <div className="mx-auto max-w-3xl">
+          <a
+            href="https://cold-outreach-three.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block rounded-2xl border border-primary/20 bg-gradient-to-r from-primary/10 via-primary/5 to-primary/10 p-8 text-center transition-all hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5"
+          >
+            <p className="mb-2 text-lg font-semibold text-foreground">
+              Ready to reach customers?
+            </p>
+            <p className="mb-4 text-sm text-muted-foreground">
+              Now that your legal docs are ready, start growing your business with AI-powered cold outreach that actually converts.
+            </p>
+            <span className="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground">
+              Try our AI Outreach Agent &rarr;
+            </span>
+          </a>
+        </div>
+      </section>
+
       {/* Footer */}
       <footer className="border-t border-border px-4 py-8">
         <div className="mx-auto max-w-5xl text-center text-sm text-muted-foreground">
@@ -176,6 +198,17 @@ export default function Home() {
           <p className="mt-2">
             &copy; {new Date().getFullYear()} Privacy Policy Generator. Built
             with AI.
+          </p>
+          <p className="mt-2">
+            <a
+              href="https://cold-outreach-three.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary underline-offset-4 hover:underline"
+            >
+              AI Outreach Agent
+            </a>
+            {" "}&mdash; Automate your cold outreach with AI
           </p>
         </div>
       </footer>
